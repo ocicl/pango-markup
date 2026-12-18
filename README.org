@@ -4,6 +4,6 @@ A small library to handle text markup in the Pango markup style.
 
 |---------+--------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/pango-markup.git |
-| commit  | f58bb50                                          |
+| commit  | c4e1407                                          |
 | systems | pango-markup                                     |
 |---------+--------------------------------------------------| 
